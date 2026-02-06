@@ -96,11 +96,3 @@ xgb_tip_model.pkl
 
 ---
 
-
-
-* 🔹 Make this **ATS-optimized**
-* 🔹 Add **resume bullet points** for this project
-* 🔹 Write a **LinkedIn post** for it
-* 🔹 Help you **deploy** it
-
-Just say the word 💻✨
